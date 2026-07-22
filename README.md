@@ -184,13 +184,13 @@ PASTE POWER BI LINK HERE: https://drive.google.com/file/d/10U8HUgRSTfqtLGc6PQX_l
 
 ## Project Files
 
-├── README.md
-├── Brent_Gist_Zomato_Sales_Analysis_Report.pdf
-├── Dashboard_Link.txt
-├── Dashboard_Instructions.txt
-├── orders.csv
-├── restaurant.csv
-└── Zomato_Sales_Performance_Dashboard.pbix
+README.md
+Brent_Gist_Zomato_Sales_Analysis_Report.pdf
+Dashboard_Link.txt
+Dashboard_Instructions.txt
+orders.csv
+restaurant.csv
+Zomato_Sales_Performance_Dashboard.pbix
 
 ## Tools Used
 
