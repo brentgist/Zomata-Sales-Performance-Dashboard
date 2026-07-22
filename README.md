@@ -180,7 +180,7 @@ Dashboard Link
 
 Add the published Power BI dashboard URL here:
 
-PASTE POWER BI LINK HERE 
+PASTE POWER BI LINK HERE: https://drive.google.com/file/d/10U8HUgRSTfqtLGc6PQX_lFtRurFVb8dX/view?usp=drive_link 
 
 ## Project Files
 
